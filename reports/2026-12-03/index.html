@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CPI Report - December 3, 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #131315;
+      background: #F0F0F0;
+      padding: 32px 16px;
+    }
+    .page { max-width: 800px; margin: 0 auto; }
+
+    .card {
+      background: #FFFFFF;
+      border-radius: 12px;
+      border-left: 3px solid #FF70DB;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      margin-bottom: 24px;
+      padding: 32px;
+      page-break-inside: avoid;
+    }
+    .card-header { border-left: none; padding: 32px 32px 24px; }
+
+    .header-logo { margin-bottom: 16px; }
+    .header-client { font-family: 'DM Serif Display', serif; font-size: 28px; color: #131315; margin-bottom: 4px; }
+    .header-type { font-family: 'Poppins', sans-serif; font-size: 16px; color: #909DA3; font-weight: 500; margin-bottom: 4px; }
+    .header-date { font-family: 'Roboto Mono', monospace; font-size: 13px; color: #909DA3; }
+    .header-line { border: none; border-top: 3px solid #FF70DB; margin-top: 20px; }
+
+    h2 { font-family: 'DM Serif Display', serif; font-size: 22px; color: #131315; margin-bottom: 16px; }
+    h3 { font-family: 'DM Serif Display', serif; font-size: 17px; color: #131315; margin-bottom: 12px; margin-top: 24px; }
+    h3:first-of-type { margin-top: 0; }
+
+    .label { font-family: 'Roboto Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #909DA3; }
+
+    .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
+    .stat-box { text-align: center; background: #F0F0F0; border-radius: 8px; padding: 16px 8px; }
+    .stat-label { font-family: 'Roboto Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.8px; color: #909DA3; margin-bottom: 4px; }
+    .stat-value { font-family: 'DM Serif Display', serif; font-size: 24px; color: #131315; }
+    .stat-sub { font-size: 11px; color: #909DA3; margin-top: 2px; }
+
+    table { width: 100%; border-collapse: collapse; margin-bottom: 16px; font-size: 14px; }
+    th { font-family: 'Roboto Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; color: #909DA3; text-align: left; padding: 8px 10px; border-bottom: 2px solid #F0F0F0; }
+    td { padding: 10px; border-bottom: 1px solid #F0F0F0; }
+    tr:last-child td { border-bottom: none; }
+
+    .note-box { background: #F8F8F8; border-radius: 8px; padding: 20px; margin: 16px 0; }
+    .note-box p { margin-bottom: 10px; }
+    .note-box p:last-child { margin-bottom: 0; }
+
+    .highlight { background: #E8F0FE; font-weight: 600; border-radius: 3px; }
+    .highlight-good { background: #E6F4EA; font-weight: 600; border-radius: 3px; }
+    .highlight-warn { background: #FEF3F2; font-weight: 600; border-radius: 3px; }
+
+    .tag { font-family: 'Roboto Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: 0.5px; padding: 2px 6px; border-radius: 3px; display: inline-block; vertical-align: middle; }
+    .tag-search { background: #E8F0FE; color: #1A56DB; }
+    .tag-meta { background: #E8F5E9; color: #1E8E3E; }
+    .tag-new { background: #FFF3E0; color: #E65100; }
+
+    p { margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+
+    a { color: #2079A0; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    @media print { body { background: #fff; padding: 0; } .card { box-shadow: none; border: 1px solid #eee; page-break-inside: avoid; } }
+    @media (max-width: 600px) { .stat-grid { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <div class="card card-header">
+      <div class="header-logo">
+        <svg preserveAspectRatio="xMidYMid meet" overflow="visible" style="display: block; width: 48px; height: 48px;" viewBox="0 0 95.1219 94.794" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g>
+            <path d="M71.3443 0.000195313H74.6538C85.9545 0.000195313 95.1219 9.13708 95.1219 20.4002V74.394C95.1219 85.6571 85.9545 94.794 74.6538 94.794H71.3443V0.000195313Z" fill="#131315"/>
+            <path d="M59.4555 22.3882V1.32169C59.4555 0.597633 58.8674 0 58.1294 0H23.7776C10.6434 0 0 10.608 0 23.6984V71.0953C0 84.1858 10.6434 94.7938 23.7776 94.7938H58.1294C58.8558 94.7938 59.4555 94.2076 59.4555 93.4721V72.4055C59.4555 71.6815 58.8674 71.0838 58.1294 71.0838H25.1037C24.3772 71.0838 23.7776 70.4977 23.7776 69.7621V60.5448C23.7776 59.8208 24.3657 59.2231 25.1037 59.2231H58.1294C58.8558 59.2231 59.4555 58.637 59.4555 57.9014V36.8349C59.4555 36.1108 58.8674 35.5132 58.1294 35.5132H25.1037C24.3772 35.5132 23.7776 34.927 23.7776 34.1915V24.9742C23.7776 24.2501 24.3657 23.6525 25.1037 23.6525H58.1294C58.8558 23.6525 59.4555 23.0663 59.4555 22.3308V22.3882Z" fill="#131315"/>
+          </g>
+        </svg>
+      </div>
+      <div class="header-client">Chicago Psychoanalytic Institute</div>
+      <div class="header-type">Weekly Report</div>
+      <div class="header-date">December 3, 2026 &nbsp;|&nbsp; Prepared by Earned Impact</div>
+      <hr class="header-line" />
+    </div>
+
+    <!-- GOOGLE ADS -->
+    <div class="card">
+      <h2>Google Ads</h2>
+      <p class="label" style="margin-bottom: 16px">November 25 to December 3, 2026</p>
+
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-label">Conversions</div>
+          <div class="stat-value">1</div>
+          <div class="stat-sub">Adult Therapy Services</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Total Spend</div>
+          <div class="stat-value">$603</div>
+          <div class="stat-sub">Across 4 campaigns</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Total Clicks</div>
+          <div class="stat-value">479</div>
+          <div class="stat-sub">$1.26 avg CPC</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Cost per Conv.</div>
+          <div class="stat-value">$603</div>
+          <div class="stat-sub">1 conversion this period</div>
+        </div>
+      </div>
+
+      <h3>Campaign Breakdown</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Campaign</th>
+            <th>Conv.</th>
+            <th>Clicks</th>
+            <th>Spend</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Search - Adult Therapy Services <span class="tag tag-search" style="margin-left: 6px">Search</span></td>
+            <td class="highlight-good">1</td>
+            <td>214</td>
+            <td>$161.74</td>
+          </tr>
+          <tr>
+            <td>Child &amp; Adolescent Therapy <span class="tag tag-search" style="margin-left: 6px">Search</span></td>
+            <td>0</td>
+            <td>128</td>
+            <td>$121.62</td>
+          </tr>
+          <tr>
+            <td>EI_CPI_Search_Barr-Harris <span class="tag tag-search" style="margin-left: 6px">Search</span></td>
+            <td>0</td>
+            <td>74</td>
+            <td>$163.14</td>
+          </tr>
+          <tr>
+            <td>EI_CPI_Search_Transitional Life Stages <span class="tag tag-search" style="margin-left: 6px">Search</span></td>
+            <td>0</td>
+            <td>63</td>
+            <td>$156.43</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-box">
+        <p><strong>Adult Therapy Services</strong> generated the only conversion this period and led click volume with 214 clicks at $161.74 spend, the most efficient campaign at $0.76 per click. <strong>Child &amp; Adolescent Therapy</strong> followed with 128 clicks at $121.62.</p>
+        <p><strong>Barr-Harris</strong> had the highest spend ($163.14) relative to its 74 clicks ($2.20 per click), driven by competitive grief-related keywords. <strong>Transitional Life Stages</strong> continued without conversions at $156.43 spend across 63 clicks.</p>
+        <p><strong>Mobile</strong> drove the period's only conversion and accounted for 66.2% of clicks (317 of 479). Desktop generated 155 clicks with no conversions. The single conversion on a 9-day window is consistent with typical weekly fluctuation; the monthly trend remains the better measure of campaign health.</p>
+      </div>
+
+      <h3>Top Keywords</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Keyword</th>
+            <th>Clicks</th>
+            <th>Spend</th>
+            <th>CTR</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Chicago psychoanalytic institute</td>
+            <td>77</td>
+            <td>$35.77</td>
+            <td>40.53%</td>
+          </tr>
+          <tr>
+            <td>death of a loved one</td>
+            <td>60</td>
+            <td>$131.98</td>
+            <td>1.68%</td>
+          </tr>
+          <tr>
+            <td>therapist for family issues</td>
+            <td>44</td>
+            <td>$116.27</td>
+            <td>4.45%</td>
+          </tr>
+          <tr>
+            <td>therapist Chicago</td>
+            <td>31</td>
+            <td>$28.88</td>
+            <td>6.95%</td>
+          </tr>
+          <tr>
+            <td>stress management therapy</td>
+            <td>21</td>
+            <td>$15.21</td>
+            <td>1.12%</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-box">
+        <p>The branded term "Chicago psychoanalytic institute" continues to lead at 77 clicks with a 40.53% CTR, up from 33.48% last period. Grief-related searches remain strong: "death of a loved one" pulled 60 clicks at $131.98. Holiday-specific terms like "dealing with loss during holidays" are now appearing in the search terms, confirming seasonal demand for Barr-Harris messaging.</p>
+        <p>"Therapist for family issues" (44 clicks, 4.45% CTR) and "therapist Chicago" (31 clicks, 6.95% CTR) continue generating consistent local therapy search volume.</p>
+      </div>
+    </div>
+
+    <!-- META ADS -->
+    <div class="card">
+      <h2>Meta (Facebook) Ads</h2>
+      <p class="label" style="margin-bottom: 16px">November 25 to December 3, 2026 | Brand Awareness Campaign</p>
+
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-label">Amount Spent</div>
+          <div class="stat-value">$80.05</div>
+          <div class="stat-sub">$10/day budget</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Link Clicks</div>
+          <div class="stat-value">221</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Cost per Click</div>
+          <div class="stat-value">$0.36</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Impressions</div>
+          <div class="stat-value">3,244</div>
+          <div class="stat-sub">2,187 unique reach</div>
+        </div>
+      </div>
+
+      <div class="note-box">
+        <p>The brand awareness campaign delivered <strong>221 link clicks</strong> at <strong>$0.36 per click</strong> over the 9-day period, slightly above the $0.32 CPC from the full November report but still well within efficient range. The campaign reached <strong>2,187 unique people</strong> with 3,244 impressions on the $10/day budget. Meta continues to serve as a cost-effective top-of-funnel channel for brand visibility.</p>
+      </div>
+    </div>
+
+    <!-- COMBINED PAID -->
+    <div class="card">
+      <h2>Combined Paid Performance</h2>
+      <p class="label" style="margin-bottom: 16px">November 25 to December 3, 2026 | Google + Meta</p>
+
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-label">Conversions</div>
+          <div class="stat-value">1</div>
+          <div class="stat-sub">Google Ads (Meta is awareness)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Total Clicks</div>
+          <div class="stat-value">700</div>
+          <div class="stat-sub">479 Google + 221 Meta</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Total Spend</div>
+          <div class="stat-value">$683</div>
+          <div class="stat-sub">$603 Google + $80 Meta</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Avg CPC</div>
+          <div class="stat-value">$0.98</div>
+          <div class="stat-sub">Blended across both</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- IN THE PIPELINE -->
+    <div class="card">
+      <h2>In the Pipeline</h2>
+
+      <h3>Upcoming Campaigns</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Campaign</th>
+            <th>Channel</th>
+            <th>Target Launch</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Holiday Campaign</td>
+            <td>
+              <span class="tag tag-search">Google Ads</span>
+              <span class="tag tag-meta" style="margin-left: 4px">Meta</span>
+            </td>
+            <td>This week</td>
+          </tr>
+          <tr>
+            <td>New Year Campaign</td>
+            <td><span class="tag tag-search">Google Ads</span></td>
+            <td>Between Christmas and NYE</td>
+          </tr>
+          <tr>
+            <td>Seasonal Depression</td>
+            <td><span class="tag tag-search">Google Ads</span></td>
+            <td>Late January / Early February</td>
+          </tr>
+          <tr>
+            <td>Transitional Life Stages <span class="highlight-warn" style="font-size: 12px; padding: 2px 6px;">Pausing</span></td>
+            <td><span class="tag tag-search">Google Ads</span></td>
+            <td>Resuming late Spring 2027</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Other</h3>
+      <ul>
+        <li><strong>HIPAA compliance review:</strong> Review website for HIPAA compliance requirements and identify any necessary updates.</li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>
