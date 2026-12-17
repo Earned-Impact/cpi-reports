@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CPI Report - December 17, 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #131315;
+      background: #F0F0F0;
+      padding: 32px 16px;
+    }
+    .page { max-width: 800px; margin: 0 auto; }
+
+    .card {
+      background: #FFFFFF;
+      border-radius: 12px;
+      border-left: 3px solid #FF70DB;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+      margin-bottom: 24px;
+      padding: 32px;
+      page-break-inside: avoid;
+    }
+    .card-header { border-left: none; padding: 32px 32px 24px; }
+
+    .header-logo { margin-bottom: 16px; }
+    .header-client { font-family: 'DM Serif Display', serif; font-size: 28px; color: #131315; margin-bottom: 4px; }
+    .header-type { font-family: 'Poppins', sans-serif; font-size: 16px; color: #909DA3; font-weight: 500; margin-bottom: 4px; }
+    .header-date { font-family: 'Roboto Mono', monospace; font-size: 13px; color: #909DA3; }
+    .header-line { border: none; border-top: 3px solid #FF70DB; margin-top: 20px; }
+
+    h2 { font-family: 'DM Serif Display', serif; font-size: 22px; color: #131315; margin-bottom: 16px; }
+    h3 { font-family: 'DM Serif Display', serif; font-size: 17px; color: #131315; margin-bottom: 12px; margin-top: 24px; }
+    h3:first-of-type { margin-top: 0; }
+
+    .label { font-family: 'Roboto Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #909DA3; }
+
+    .stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
+    .stat-box { text-align: center; background: #F0F0F0; border-radius: 8px; padding: 16px 8px; }
+    .stat-label { font-family: 'Roboto Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.8px; color: #909DA3; margin-bottom: 4px; }
+    .stat-value { font-family: 'DM Serif Display', serif; font-size: 24px; color: #131315; }
+    .stat-sub { font-size: 11px; color: #909DA3; margin-top: 2px; }
+
+    table { width: 100%; border-collapse: collapse; margin-bottom: 16px; font-size: 14px; }
+    th { font-family: 'Roboto Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.5px; color: #909DA3; text-align: left; padding: 8px 10px; border-bottom: 2px solid #F0F0F0; }
+    td { padding: 10px; border-bottom: 1px solid #F0F0F0; }
+    tr:last-child td { border-bottom: none; }
+
+    .note-box { background: #F8F8F8; border-radius: 8px; padding: 20px; margin: 16px 0; }
+    .note-box p { margin-bottom: 10px; }
+    .note-box p:last-child { margin-bottom: 0; }
+
+    .highlight { background: #E8F0FE; font-weight: 600; border-radius: 3px; }
+    .highlight-good { background: #E6F4EA; font-weight: 600; border-radius: 3px; }
+    .highlight-warn { background: #FEF3F2; font-weight: 600; border-radius: 3px; }
+
+    .tag { font-family: 'Roboto Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: 0.5px; padding: 2px 6px; border-radius: 3px; display: inline-block; vertical-align: middle; }
+    .tag-search { background: #E8F0FE; color: #1A56DB; }
+    .tag-meta { background: #E8F5E9; color: #1E8E3E; }
+    .tag-new { background: #FFF3E0; color: #E65100; }
+    .tag-paused { background: #FEF3F2; color: #B42318; }
+
+    p { margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { margin-bottom: 6px; }
+
+    a { color: #2079A0; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    @media print { body { background: #fff; padding: 0; } .card { box-shadow: none; border: 1px solid #eee; page-break-inside: avoid; } }
+    @media (max-width: 600px) { .stat-grid { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <div class="card card-header">
+      <div class="header-logo">
+        <svg preserveAspectRatio="xMidYMid meet" overflow="visible" style="display: block; width: 48px; height: 48px;" viewBox="0 0 95.1219 94.794" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g>
+            <path d="M71.3443 0.000195313H74.6538C85.9545 0.000195313 95.1219 9.13708 95.1219 20.4002V74.394C95.1219 85.6571 85.9545 94.794 74.6538 94.794H71.3443V0.000195313Z" fill="#131315"/>
+            <path d="M59.4555 22.3882V1.32169C59.4555 0.597633 58.8674 0 58.1294 0H23.7776C10.6434 0 0 10.608 0 23.6984V71.0953C0 84.1858 10.6434 94.7938 23.7776 94.7938H58.1294C58.8558 94.7938 59.4555 94.2076 59.4555 93.4721V72.4055C59.4555 71.6815 58.8674 71.0838 58.1294 71.0838H25.1037C24.3772 71.0838 23.7776 70.4977 23.7776 69.7621V60.5448C23.7776 59.8208 24.3657 59.2231 25.1037 59.2231H58.1294C58.8558 59.2231 59.4555 58.637 59.4555 57.9014V36.8349C59.4555 36.1108 58.8674 35.5132 58.1294 35.5132H25.1037C24.3772 35.5132 23.7776 34.927 23.7776 34.1915V24.9742C23.7776 24.2501 24.3657 23.6525 25.1037 23.6525H58.1294C58.8558 23.6525 59.4555 23.0663 59.4555 22.3308V22.3882Z" fill="#131315"/>
+          </g>
+        </svg>
+      </div>
+      <div class="header-client">Chicago Psychoanalytic Institute</div>
+      <div class="header-type">Monthly Report</div>
+      <div class="header-date">December 17, 2026 &nbsp;|&nbsp; Prepared by Earned Impact</div>
+      <hr class="header-line" />
+    </div>
+
+    <!-- GOOGLE ADS -->
+    <div class="card">
+      <h2>Google Ads</h2>
+      <p class="label" style="margin-bottom: 16px">December 1 &ndash; 17, 2026 (Month to Date)</p>
+
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-label">Conversions</div>
+          <div class="stat-value">2</div>
+          <div class="stat-sub">Adult Therapy Services</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Total Spend</div>
+          <div class="stat-value">$1,181</div>
+          <div class="stat-sub">Across 5 campaigns</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Total Clicks</div>
+          <div class="stat-value">917</div>
+          <div class="stat-sub">$1.29 avg CPC (industry avg: $4.22)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Cost per Conv.</div>
+          <div class="stat-value">$590</div>
+          <div class="stat-sub">MTD &mdash; will improve as month closes</div>
+        </div>
+      </div>
+
+      <h3>Campaign Breakdown</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Campaign</th>
+            <th>Conv.</th>
+            <th>Clicks</th>
+            <th>Spend</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Search - Adult Therapy Services <span class="tag tag-search" style="margin-left: 6px">Search</span></td>
+            <td class="highlight-good">2</td>
+            <td>409</td>
+            <td>$285.86</td>
+          </tr>
+          <tr>
+            <td>EI_CPI_Search_Barr-Harris <span class="tag tag-search" style="margin-left: 6px">Search</span></td>
+            <td>0</td>
+            <td>136</td>
+            <td>$286.34</td>
+          </tr>
+          <tr>
+            <td>Child &amp; Adolescent Therapy <span class="tag tag-search" style="margin-left: 6px">Search</span></td>
+            <td>0</td>
+            <td>244</td>
+            <td>$215.82</td>
+          </tr>
+          <tr>
+            <td>Holiday Campaign <span class="tag tag-new" style="margin-left: 6px">New</span></td>
+            <td>0</td>
+            <td>45</td>
+            <td>$190.27</td>
+          </tr>
+          <tr>
+            <td>EI_CPI_Search_Transitional Life Stages <span class="tag tag-paused" style="margin-left: 6px">Paused</span></td>
+            <td>0</td>
+            <td>83</td>
+            <td>$202.63</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Industry Benchmarks</h3>
+      <div class="note-box" style="margin-top: 0;">
+        <table style="margin-bottom: 0;">
+          <thead>
+            <tr>
+              <th>Benchmark</th>
+              <th>CPI</th>
+              <th>Mental Health Avg</th>
+              <th>All Industries Avg</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cost per Click</td>
+              <td class="highlight-good">$1.29</td>
+              <td>$4.22</td>
+              <td>$5.42</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="margin-top: 10px; font-size: 13px;">CPI is paying roughly one-third of what most mental health organizations pay per click, and less than a quarter of the all-industry average. <em>(2026 Google Ads benchmarks.)</em></p>
+      </div>
+
+      <div class="note-box">
+        <p><strong>Adult Therapy Services</strong> generated both inquiries and the most clicks (409) at $0.70 per click. Both came from mobile. The $590 cost per inquiry is a partial-month number &mdash; we expect it to come down as the other campaigns pick up. Each new therapy client typically stays for ongoing sessions, so even one inquiry can represent meaningful revenue.</p>
+        <p><strong>Holiday Campaign</strong> went live this period, reaching people searching for support around holiday grief, seasonal stress, and depression. Early click rates are 10&ndash;15%, well above the account average. With only 45 clicks so far, it is still ramping up and we expect inquiries to follow through the rest of December.</p>
+        <p><strong>Transitional Life Stages</strong> has been paused as planned. Its budget has been redirected to the Holiday and seasonal campaigns. It will resume in late Spring 2027.</p>
+      </div>
+
+      <h3>Top Keywords</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Keyword</th>
+            <th>Clicks</th>
+            <th>Spend</th>
+            <th>CTR</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Chicago psychoanalytic institute</td>
+            <td>138</td>
+            <td>$54.53</td>
+            <td>34.24%</td>
+          </tr>
+          <tr>
+            <td>death of a loved one</td>
+            <td>98</td>
+            <td>$205.24</td>
+            <td>1.67%</td>
+          </tr>
+          <tr>
+            <td>therapist Chicago</td>
+            <td>71</td>
+            <td>$67.50</td>
+            <td>5.56%</td>
+          </tr>
+          <tr>
+            <td>therapist for family issues</td>
+            <td>59</td>
+            <td>$152.61</td>
+            <td>4.07%</td>
+          </tr>
+          <tr>
+            <td>i need a therapist near me</td>
+            <td>42</td>
+            <td>$29.25</td>
+            <td>1.19%</td>
+          </tr>
+          <tr>
+            <td>stress management therapy</td>
+            <td>39</td>
+            <td>$23.55</td>
+            <td>0.73%</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-box">
+        <p>People searching CPI by name continue to click at a high rate (34%). Grief-related searches are the strongest non-branded category, with &ldquo;death of a loved one&rdquo; driving 98 clicks for the Barr-Harris campaign.</p>
+        <p>Holiday-specific terms are now showing up for the first time &mdash; &ldquo;grief during the holidays,&rdquo; &ldquo;holiday stress counseling,&rdquo; and &ldquo;depression during the holidays&rdquo; all have above-average click rates, confirming the seasonal campaign is well-timed.</p>
+      </div>
+
+      <h3>Changes from Last Period</h3>
+      <p class="label" style="margin-bottom: 12px">Comparing Nov 25&ndash;Dec 3 (9 days) &rarr; Dec 1&ndash;17 (17 days MTD)</p>
+      <div class="note-box">
+        <p><strong>Holiday Campaign launched</strong> &mdash; seasonal outreach is live and showing strong early click rates (10&ndash;15%).</p>
+        <p><strong>Transitional Life Stages paused</strong> &mdash; budget redirected to seasonal campaigns as discussed. Resuming late Spring 2027.</p>
+        <p><strong>Barr-Harris gaining momentum</strong> &mdash; &ldquo;death of a loved one&rdquo; jumped from 60 to 98 clicks. Holiday grief terms appearing for the first time.</p>
+        <p><strong>Desktop share up</strong> &mdash; 30% of clicks came from desktop (usually ~10%). Likely driven by people browsing on laptops during the holidays. The 25&ndash;44 age range made up 49% of ad views.</p>
+        <p><strong>Meta cost per click improved</strong> &mdash; down from $0.36 to $0.31. Reached 6,450 people (vs. 2,187 in the prior 9-day period).</p>
+      </div>
+    </div>
+
+    <!-- META ADS -->
+    <div class="card">
+      <h2>Meta (Facebook) Ads</h2>
+      <p class="label" style="margin-bottom: 16px">December 1 &ndash; 17, 2026 | Brand Awareness Campaign</p>
+
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-label">Amount Spent</div>
+          <div class="stat-value">$163</div>
+          <div class="stat-sub">$10/day budget</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Link Clicks</div>
+          <div class="stat-value">520</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Cost per Click</div>
+          <div class="stat-value">$0.31</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Impressions</div>
+          <div class="stat-value">9,648</div>
+          <div class="stat-sub">6,450 unique reach</div>
+        </div>
+      </div>
+
+      <div class="note-box">
+        <p><strong>520 people clicked through</strong> to the CPI website at <strong>$0.31 per click</strong> (down from $0.36 last period). The ads were shown 9,648 times and reached <strong>6,450 unique people</strong> on the $10/day budget &mdash; nearly 3x the weekly average from November.</p>
+      </div>
+    </div>
+
+    <!-- WEBSITE TRAFFIC -->
+    <div class="card">
+      <h2>Website Traffic</h2>
+      <p class="label" style="margin-bottom: 16px">December 1 &ndash; 17, 2026 | Google Analytics</p>
+
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-label">Total Sessions</div>
+          <div class="stat-value">31,394</div>
+          <div class="stat-sub">24,920 new users</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Engaged Sessions</div>
+          <div class="stat-value">11,107</div>
+          <div class="stat-sub">35.4% engagement rate</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Key Events</div>
+          <div class="stat-value">47</div>
+          <div class="stat-sub">0.14% session rate</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">New Leads</div>
+          <div class="stat-value">31</div>
+          <div class="stat-sub">MTD lead acquisition</div>
+        </div>
+      </div>
+
+      <h3>Traffic by Channel</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Channel</th>
+            <th>Sessions</th>
+            <th>Engaged</th>
+            <th>Eng. Rate</th>
+            <th>Key Events</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Direct</td>
+            <td>15,590 (49.7%)</td>
+            <td>2,343</td>
+            <td>15.0%</td>
+            <td>8</td>
+          </tr>
+          <tr>
+            <td>Organic Search</td>
+            <td>13,319 (42.4%)</td>
+            <td>7,846</td>
+            <td class="highlight-good">58.9%</td>
+            <td class="highlight-good">18</td>
+          </tr>
+          <tr>
+            <td>Paid Search</td>
+            <td>867 (2.8%)</td>
+            <td>479</td>
+            <td>55.3%</td>
+            <td>4</td>
+          </tr>
+          <tr>
+            <td>Referral</td>
+            <td>697 (2.2%)</td>
+            <td>289</td>
+            <td>41.5%</td>
+            <td class="highlight-good">15</td>
+          </tr>
+          <tr>
+            <td>AI Assistant</td>
+            <td>125 (0.4%)</td>
+            <td>80</td>
+            <td class="highlight-good">64.0%</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td>Organic Social</td>
+            <td>101 (0.3%)</td>
+            <td>46</td>
+            <td>45.5%</td>
+            <td>1</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Leads by Channel</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Channel</th>
+            <th>New Leads</th>
+            <th>Share</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Organic Search</td>
+            <td class="highlight-good">16</td>
+            <td>51.6%</td>
+          </tr>
+          <tr>
+            <td>Direct</td>
+            <td>6</td>
+            <td>19.4%</td>
+          </tr>
+          <tr>
+            <td>Paid Search</td>
+            <td>5</td>
+            <td>16.1%</td>
+          </tr>
+          <tr>
+            <td>AI Assistant</td>
+            <td>2</td>
+            <td>6.5%</td>
+          </tr>
+          <tr>
+            <td>Organic Social</td>
+            <td>1</td>
+            <td>3.2%</td>
+          </tr>
+          <tr>
+            <td>Referral</td>
+            <td>1</td>
+            <td>3.2%</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-box">
+        <p><strong>Organic search</strong> is the top source of inquiries &mdash; 16 of 31 leads came from people finding CPI through Google. These visitors also spend the most time on the site (59% stay and browse, vs. 15% for direct visitors).</p>
+        <p><strong>Referral traffic</strong> (links from other websites) had the highest inquiry rate of any channel &mdash; 15 inquiries from just 697 visits. Whatever sites are linking to CPI are sending people who are ready to reach out.</p>
+        <p><strong>AI Assistant traffic</strong> is new. People are finding CPI through tools like ChatGPT and Google Gemini &mdash; 125 visits so far in December, with 2 leads. This matches what Maddie mentioned about intakes citing ChatGPT. We&rsquo;ll track this month-over-month going forward.</p>
+        <p><em>Note on inquiry counts:</em> Google Ads shows 2 inquiries, while Google Analytics shows 5 from paid search. This is normal &mdash; Google Ads only counts people who reached out right after clicking an ad, while Analytics also gives credit if someone clicked an ad earlier and came back later. Both are accurate.</p>
+      </div>
+    </div>
+
+    <!-- TOP LANDING PAGES -->
+    <div class="card">
+      <h2>Top Landing Pages</h2>
+      <p class="label" style="margin-bottom: 16px">December 1 &ndash; 17, 2026 | By Sessions</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Page</th>
+            <th>Sessions</th>
+            <th>Key Events</th>
+            <th>Avg Engagement</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Homepage (/)</td>
+            <td>1,633</td>
+            <td class="highlight-good">14</td>
+            <td>41s</td>
+          </tr>
+          <tr>
+            <td>/treatment-center</td>
+            <td>610</td>
+            <td>1</td>
+            <td>22s</td>
+          </tr>
+          <tr>
+            <td>/events/list</td>
+            <td>557</td>
+            <td>0</td>
+            <td>7s</td>
+          </tr>
+          <tr>
+            <td>Mourning &amp; Melancholia (blog)</td>
+            <td>395</td>
+            <td>0</td>
+            <td>55s</td>
+          </tr>
+          <tr>
+            <td>Malignant Narcissism (blog)</td>
+            <td>357</td>
+            <td>0</td>
+            <td>2m 02s</td>
+          </tr>
+          <tr>
+            <td>True Self / False Self (blog)</td>
+            <td>352</td>
+            <td>0</td>
+            <td>1m 44s</td>
+          </tr>
+          <tr>
+            <td>Splitting Psychology (blog)</td>
+            <td>336</td>
+            <td>0</td>
+            <td>1m 44s</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="note-box">
+        <p>Blog posts bring visitors to the site (300&ndash;400 each) and keep them reading for 1&ndash;2 minutes. They don&rsquo;t directly generate inquiries, but they build CPI&rsquo;s reputation and feed the organic search traffic that does. The <strong>homepage</strong> is where most inquiries happen &mdash; 14 of 47 this month.</p>
+      </div>
+    </div>
+
+    <!-- SEO & SEARCH LANDSCAPE -->
+    <div class="card">
+      <h2>SEO &amp; Search Landscape</h2>
+      <p class="label" style="margin-bottom: 16px">November 2026 SEO Report + December Algorithm Context</p>
+
+      <div class="note-box">
+        <p><strong>November SEO Report:</strong> The full November SEO analysis is available at <a href="https://cpi-2026-11-seo-report.vercel.app/" target="_blank">cpi-2026-11-seo-report.vercel.app</a>.</p>
+      </div>
+
+      <h3>Google Algorithm Update &mdash; December 2026</h3>
+      <p>Google changed how it ranks websites in late November. Some large sites lost up to 50% of their search traffic, especially blog and educational content. CPI&rsquo;s blog traffic dipped briefly but bounced back faster than most.</p>
+
+      <p><strong>The number that matters &mdash; inquiries &mdash; stayed healthy.</strong> 31 new leads so far in December, with organic search still the top source. We will adjust our SEO approach in January to stay ahead of these changes, including formatting updates and tracking CPI&rsquo;s visibility in AI search tools like ChatGPT and Gemini.</p>
+    </div>
+
+    <!-- PRIVACY REVIEW -->
+    <div class="card">
+      <h2>Privacy &amp; Compliance Review</h2>
+      <p class="label" style="margin-bottom: 16px">HIPAA Website Review &mdash; Completed December 2026</p>
+
+      <p>We completed a privacy review of the CPI website and resolved the items within our control. A detailed summary of findings and action items has been prepared and will be shared separately for your review.</p>
+
+      <h3>What We Fixed</h3>
+      <ul>
+        <li>Stopped search query data from reaching Google through areas we control</li>
+        <li>Identified and documented all third-party tracking on the site</li>
+      </ul>
+
+      <h3>What Needs Your Input</h3>
+      <ul>
+        <li><strong>Search box tracking:</strong> An older Google Tag Manager setup (from ArcStone) still transmits search queries. We need CPI to confirm which removal option you prefer.</li>
+        <li><strong>Advertising tags on clinical pages:</strong> A decision is needed on whether to remove, adjust, or accept the current ad tracking on treatment-related pages.</li>
+        <li><strong>Admin account cleanup:</strong> 12 accounts have full administrator access, including 4 from outside agencies. We need to know which should keep access.</li>
+        <li><strong>Legal page updates:</strong> We can draft a Notice of Privacy Practices, an updated privacy policy, and a crisis information block &mdash; but these need your legal review before publishing.</li>
+      </ul>
+
+      <div class="note-box">
+        <p>The full findings and options will be shared in a separate email. The fastest path forward is a short call to settle the tracking and admin access decisions. Everything else can follow at your pace.</p>
+      </div>
+    </div>
+
+    <!-- PIPELINE -->
+    <div class="card">
+      <h2>Pipeline &amp; Next Steps</h2>
+
+      <h3>Campaign Status</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Campaign</th>
+            <th>Channel</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Holiday Campaign</td>
+            <td>
+              <span class="tag tag-search">Google Ads</span>
+            </td>
+            <td><span class="highlight-good" style="font-size: 12px; padding: 2px 6px;">Live</span></td>
+          </tr>
+          <tr>
+            <td>New Year Campaign</td>
+            <td><span class="tag tag-search">Google Ads</span></td>
+            <td>Launching between Christmas &amp; NYE</td>
+          </tr>
+          <tr>
+            <td>Seasonal Depression</td>
+            <td><span class="tag tag-search">Google Ads</span></td>
+            <td>Late January / Early February</td>
+          </tr>
+          <tr>
+            <td>Transitional Life Stages</td>
+            <td><span class="tag tag-search">Google Ads</span></td>
+            <td><span class="highlight-warn" style="font-size: 12px; padding: 2px 6px;">Paused</span> &mdash; resuming late Spring 2027</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h3>Content &amp; SEO</h3>
+      <ul>
+        <li><strong>Blog topics:</strong> Monthly topic list will now be shared with CPI for review before publishing. If John would like to contribute additional posts, he can coordinate from that list.</li>
+        <li><strong>Blog disclaimers:</strong> Educational disclaimers are being added to all blog posts to clarify that content is for informational purposes and does not represent a service CPI offers in every case.</li>
+      </ul>
+
+      <h3>December Blog Drafts for Review</h3>
+      <p>10 new blog posts have been published as drafts for your team to review, edit, or delete before they go live:</p>
+      <ol style="margin-bottom: 12px;">
+        <li><a href="https://chicagoanalysis.org/?p=25047&amp;preview=true" target="_blank">Blog Draft 1</a></li>
+        <li><a href="https://chicagoanalysis.org/?p=25048&amp;preview=true" target="_blank">Blog Draft 2</a></li>
+        <li><a href="https://chicagoanalysis.org/?p=25049&amp;preview=true" target="_blank">Blog Draft 3</a></li>
+        <li><a href="https://chicagoanalysis.org/?p=25050&amp;preview=true" target="_blank">Blog Draft 4</a></li>
+        <li><a href="https://chicagoanalysis.org/?p=25051&amp;preview=true" target="_blank">Blog Draft 5</a></li>
+        <li><a href="https://chicagoanalysis.org/?p=25052&amp;preview=true" target="_blank">Blog Draft 6</a></li>
+        <li><a href="https://chicagoanalysis.org/?p=25053&amp;preview=true" target="_blank">Blog Draft 7</a></li>
+        <li><a href="https://chicagoanalysis.org/?p=25054&amp;preview=true" target="_blank">Blog Draft 8</a></li>
+        <li><a href="https://chicagoanalysis.org/?p=25055&amp;preview=true" target="_blank">Blog Draft 9</a></li>
+        <li><a href="https://chicagoanalysis.org/?p=25056&amp;preview=true" target="_blank">Blog Draft 10</a></li>
+      </ol>
+      <div class="note-box">
+        <p>These are saved as drafts &mdash; they will not appear on the website until published. Log into WordPress to preview them. Let us know if any should be edited or removed.</p>
+      </div>
+
+      <h3>Action Items</h3>
+      <ul>
+        <li><strong>CPI:</strong> Review and respond to the HIPAA findings email &mdash; decisions needed on search tracking, ad tags, and admin access</li>
+        <li><strong>CPI:</strong> Provide Google Ads account access for audience list review</li>
+        <li><strong>Earned Impact:</strong> Launch New Year campaign between Christmas and NYE</li>
+        <li><strong>Earned Impact:</strong> Begin SEO strategy adjustments in response to December algorithm update</li>
+        <li><strong>Earned Impact:</strong> Draft privacy policy, Notice of Privacy Practices, and crisis information block for CPI legal review</li>
+        <li><strong>January:</strong> Schedule planning meeting with Lori, Maddie, Damon, and Kaelene to map out 2027 marketing roadmap</li>
+        <li><strong>January:</strong> CEU audio project &mdash; scope and budget discussion to finalize in the new year</li>
+        <li><strong>CPI / Earned Impact:</strong> Nina&rsquo;s request to switch intake forms from Jotform to Google Forms &mdash; Fida will review HIPAA compliance implications and tracking setup changes, and provide an overview of what would need to happen</li>
+      </ul>
+    </div>
+
+  </div>
+</body>
+</html>
